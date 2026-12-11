@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>惜忆离线加入预览通道</value>
+  </data>
+  <data name="HomeItem.Content" xml:space="preserve">
+    <value>选择通道</value>
+  </data>
+  <data name="HomePageWelcomeText.Text" xml:space="preserve">
+    <value>欢迎来到主页，这是一个WinUI 3模板应用</value>
+  </data>
+  <data name="AppearanceGroup.Text" xml:space="preserve">
+    <value>外观</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="ThemeSubtitle.Text" xml:space="preserve">
+    <value>选择要显示的应用主题</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>跟随系统</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>浅色</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>深色</value>
+  </data>
+  <data name="MaterialTitle.Text" xml:space="preserve">
+    <value>背景材质</value>
+  </data>
+  <data name="MaterialSubtitle.Text" xml:space="preserve">
+    <value>选择要显示的应用材质</value>
+  </data>
+  <data name="SoundGroup.Text" xml:space="preserve">
+    <value>声音</value>
+  </data>
+  <data name="SoundToggle.Header" xml:space="preserve">
+    <value>启用控件声音</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="QQGroup.Text" xml:space="preserve">
+    <value>QQ 群</value>
+  </data>
+  <data name="DiscordGroup.Text" xml:space="preserve">
+    <value>Discord 频道</value>
+  </data>
+  <data name="Feedback.Text" xml:space="preserve">
+    <value>发送反馈</value>
+  </data>
+  <data name="ExternalOpenDialog.Title" xml:space="preserve">
+    <value>此应用尝试打开外部应用</value>
+  </data>
+  <data name="ExternalOpenDialog.PrimaryButtonText" xml:space="preserve">
+    <value>是</value>
+  </data>
+  <data name="ExternalOpenDialog.SecondaryButtonText" xml:space="preserve">
+    <value>否</value>
+  </data>
+  <data name="DialogMessage.Text" xml:space="preserve">
+    <value>是否允许？</value>
+  </data>
+  <data name="HomePageJoinButton.Content" xml:space="preserve">
+    <value>查看Github仓库</value>
+  </data>
+  <data name="Settings_SoundCard.Description" xml:space="preserve">
+    <value>控制应用中的交互提示音</value>
+  </data>
+  <data name="Settings_SoundCard.Header" xml:space="preserve">
+    <value>控件声音</value>
+  </data>
+  <data name="Settings_Breadcrumb" xml:space="preserve">
+    <value>设置</value>
+  </data>
+  <data name="NavHome.Content" xml:space="preserve">
+    <value>主页</value>
+  </data>
+  <data name="SystemInfoBar.Title" xml:space="preserve">
+    <value>系统版本</value>
+  </data>
+  <data name="CurrentStatusTitle.Text" xml:space="preserve">
+    <value>当前注册状态</value>
+  </data>
+  <data name="ChannelSelectionTitle.Text" xml:space="preserve">
+    <value>可用通道</value>
+  </data>
+  <data name="ChannelCanary.Content" xml:space="preserve">
+    <value>Canary 频道 (系统不稳定)</value>
+  </data>
+  <data name="ChannelDev.Content" xml:space="preserve">
+    <value>Dev 频道</value>
+  </data>
+  <data name="ChannelBeta.Content" xml:space="preserve">
+    <value>Beta 频道</value>
+  </data>
+  <data name="ChannelRP.Content" xml:space="preserve">
+    <value>Release Preview 频道</value>
+  </data>
+  <data name="EnrollButton.Content" xml:space="preserve">
+    <value>注册到选定频道</value>
+  </data>
+  <data name="UnenrollButton.Content" xml:space="preserve">
+    <value>停止接收 Insider 预览版</value>
+  </data>
+  <data name="RefreshButton.Content" xml:space="preserve">
+    <value>刷新状态</value>
+  </data>
+  <data name="RebootInfoBar.Title" xml:space="preserve">
+    <value>需要重启</value>
+  </data>
+  <data name="RebootInfoBar.Message" xml:space="preserve">
+    <value>更改已应用,需要重启计算机才能生效。</value>
+  </data>
+  <data name="RebootButton.Content" xml:space="preserve">
+    <value>立即重启</value>
+  </data>
+  <data name="ImportantNoticeTitle.Text" xml:space="preserve">
+    <value>重要提示</value>
+  </data>
+  <data name="OpenDiagnosticsButton.Content" xml:space="preserve">
+    <value>打开诊断和反馈设置</value>
+  </data>
+  <data name="SystemInfoBar.Message" xml:space="preserve">
+    <value>正在检测...</value>
+  </data>
+  <data name="CurrentStatusText.Text" xml:space="preserve">
+    <value>未注册</value>
+  </data>
+  <data name="FlightSigningText.Text" xml:space="preserve">
+    <value>Flight Signing：未启用</value>
+  </data>
+  <data name="ImportantNoticeContent.Text" xml:space="preserve">
+    <value>
+• Windows Insider 计划需要将诊断数据设置为“完整”。
+• 此工具仅适用于 Windows 10 v1809 及更高版本。
+• 首次注册可能需要重启以启用 Flight Signing。
+• 该工具通过修改注册表来实现离线注册，无需 Microsoft 账户。
+  </value>
+  </data>
+  <data name="ThemeHeader.Title.Text" xml:space="preserve">
+    <value>应用主题</value>
+  </data>
+  <data name="ThemeHeader.Subtitle.Text" xml:space="preserve">
+    <value>选择应用的颜色主题</value>
+  </data>
+  <data name="MaterialHeader.Title.Text" xml:space="preserve">
+    <value>背景材质</value>
+  </data>
+  <data name="MaterialHeader.Subtitle.Text" xml:space="preserve">
+    <value>选择窗口背景材质效果</value>
+  </data>
+  <data name="MaterialAcrylic.Text" xml:space="preserve">
+    <value>亚克力 (Acrylic)</value>
+  </data>
+  <data name="MaterialMica.Text" xml:space="preserve">
+    <value>云母 (Mica)</value>
+  </data>
+  <data name="MaterialMicaAlt.Text" xml:space="preserve">
+    <value>云母 Alt (Mica Alt)</value>
+  </data>
+  <data name="AboutTitle.Text" xml:space="preserve">
+    <value>关于</value>
+  </data>
+  <data name="AppPublisher.Text" xml:space="preserve">
+    <value>WinUI 3 图形界面版本</value>
+  </data>
+  <data name="AboutDescription_Part1.Text" xml:space="preserve">
+    <value>基于 </value>
+  </data>
+  <data name="AboutDescription_Part2.Text" xml:space="preserve">
+    <value> 脚本开发的图形界面版本。</value>
+  </data>
+  <data name="JoinLinks_QQ.Text" xml:space="preserve">
+    <value>加入QQ群</value>
+  </data>
+  <data name="JoinLinks_Separator.Text" xml:space="preserve">
+    <value>  |  </value>
+  </data>
+  <data name="JoinLinks_Telegram.Text" xml:space="preserve">
+    <value>加入Telegram</value>
+  </data>
+  <data name="FeedbackButton.Text" xml:space="preserve">
+    <value>发送反馈</value>
+  </data>
+  <data name="Copyright_AllRightsReserved" xml:space="preserve">
+    <value>保留所有权利。</value>
+  </data>
+  <data name="ConfirmEnrollDialog.Title" xml:space="preserve">
+    <value>确认注册</value>
+  </data>
+  <data name="ConfirmEnrollDialog.PrimaryButtonText" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ConfirmEnrollDialog.CloseButtonText" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="ConfirmEnrollDialog_Content" xml:space="preserve">
+    <value>确定要注册到 {0} 吗？
+
+这将修改系统注册表并可能需要重启。</value>
+  </data>
+  <data name="EnrollSuccessDialog.Title" xml:space="preserve">
+    <value>注册成功</value>
+  </data>
+  <data name="EnrollSuccessDialog.CloseButtonText" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="EnrollSuccessDialog_NeedReboot.Text" xml:space="preserve">
+    <value>已成功注册！需要重启计算机以完成设置。</value>
+  </data>
+  <data name="EnrollSuccessDialog_NoReboot.Text" xml:space="preserve">
+    <value>已成功注册！请在 Windows 更新中检查预览版更新。</value>
+  </data>
+  <data name="ErrorDialog.Title" xml:space="preserve">
+    <value>错误</value>
+  </data>
+  <data name="ErrorDialog.CloseButtonText" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ErrorDialog_Content" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.Title" xml:space="preserve">
+    <value>确认停止</value>
+  </data>
+  <data name="ConfirmUnenrollDialog_Content.Text" xml:space="preserve">
+    <value>确定要停止接收 Insider 预览版更新吗？
+
+这将恢复到正常的 Windows 更新。</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.PrimaryButtonText" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.CloseButtonText" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="UnenrollSuccessDialog.Title" xml:space="preserve">
+    <value>操作成功</value>
+  </data>
+  <data name="UnenrollSuccessDialog.CloseButtonText" xml:space="preserve">
+    <value>确定</value>
+  </data>
+  <data name="ConfirmRebootDialog.Title" xml:space="preserve">
+    <value>确认重启</value>
+  </data>
+  <data name="ConfirmRebootDialog_Content.Text" xml:space="preserve">
+    <value>确定要立即重启计算机吗？请先保存所有工作。</value>
+  </data>
+  <data name="ConfirmRebootDialog.PrimaryButtonText" xml:space="preserve">
+    <value>立即重启</value>
+  </data>
+  <data name="ConfirmRebootDialog.CloseButtonText" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="FeedbackDialog.Title" xml:space="preserve">
+    <value>打开外部链接</value>
+  </data>
+  <data name="FeedbackDialog_Content.Text" xml:space="preserve">
+    <value>应用即将打开外部应用，是否继续？</value>
+  </data>
+  <data name="FeedbackDialog.PrimaryButtonText" xml:space="preserve">
+    <value>继续</value>
+  </data>
+  <data name="FeedbackDialog.CloseButtonText" xml:space="preserve">
+    <value>取消</value>
+  </data>
+  <data name="Home_Breadcrumb" xml:space="preserve">
+    <value>选择通道</value>
+  </data>
+  <data name="EnrollmentStatusCard.Header" xml:space="preserve">
+    <value>当前加入状态</value>
+  </data>
+  <data name="ChannelSelectionHint.Text" xml:space="preserve">
+    <value>选择适用于这台设备的离线配置。同一配置会随当前 Windows 基线对应不同版本。</value>
+  </data>
+  <data name="FutureChannelTitle.Text" xml:space="preserve">
+    <value>实验频道（未来平台）</value>
+  </data>
+  <data name="FutureChannel" xml:space="preserve">
+    <value>实验频道（未来平台）</value>
+  </data>
+  <data name="ReleaseChannelTitle.Text" xml:space="preserve">
+    <value>发布预览频道</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>发布预览频道</value>
+  </data>
+  <data name="ExperimentalChannel" xml:space="preserve">
+    <value>实验频道</value>
+  </data>
+  <data name="Experimental26H1" xml:space="preserve">
+    <value>实验频道（26H1）</value>
+  </data>
+  <data name="BetaChannel" xml:space="preserve">
+    <value>Beta 频道</value>
+  </data>
+  <data name="Beta26H1" xml:space="preserve">
+    <value>Beta 频道（26H1）</value>
+  </data>
+  <data name="FutureDetailText" xml:space="preserve">
+    <value>尝鲜早期平台更新；回到较低版本可能需要全新安装。</value>
+  </data>
+  <data name="ExperimentalDetailText" xml:space="preserve">
+    <value>体验仍在开发中的新功能。</value>
+  </data>
+  <data name="Experimental26H1DetailText" xml:space="preserve">
+    <value>体验 26H1 基线的实验功能。</value>
+  </data>
+  <data name="BetaDetailText" xml:space="preserve">
+    <value>体验接近公开发布的新功能。</value>
+  </data>
+  <data name="Beta26H1DetailText" xml:space="preserve">
+    <value>体验 26H1 基线接近发布的新功能。</value>
+  </data>
+  <data name="ReleaseDetailText" xml:space="preserve">
+    <value>预览此系统基线即将公开发布的版本。</value>
+  </data>
+  <data name="InsiderChannelUnavailable" xml:space="preserve">
+    <value>当前版本或策略下不可选择。</value>
+  </data>
+  <data name="InsiderUnsupported" xml:space="preserve">
+    <value>不支持当前 Windows 版本。</value>
+  </data>
+  <data name="InsiderManaged" xml:space="preserve">
+    <value>Windows 更新或诊断数据由策略管理，应用不会覆盖该策略。</value>
+  </data>
+  <data name="InsiderNotEnrolled" xml:space="preserve">
+    <value>未加入</value>
+  </data>
+  <data name="InsiderEnrolled" xml:space="preserve">
+    <value>已加入：{0}</value>
+  </data>
+  <data name="InsiderSigningOn" xml:space="preserve">
+    <value>预览签名：已启用</value>
+  </data>
+  <data name="InsiderSigningOff" xml:space="preserve">
+    <value>预览签名：未启用</value>
+  </data>
+  <data name="InsiderSigningUnknown" xml:space="preserve">
+    <value>预览签名：无法读取</value>
+  </data>
+  <data name="InsiderReadError" xml:space="preserve">
+    <value>无法读取预览体验状态</value>
+  </data>
+  <data name="InsiderNotice.Text" xml:space="preserve">
+    <value>离线加入会修改本机的预览体验配置，可能需要启用可选诊断数据并重启。下载安装仍需联网，加入成功不代表 Windows 更新一定会推送。</value>
+  </data>
+  <data name="OpenOfficialChannels.Content" xml:space="preserve">
+    <value>微软预览构建列表</value>
+  </data>
+  <data name="OfflineEnginePayload" xml:space="preserve">
+    <value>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</value>
+  </data>
+  <data name="OfflineEngineLicense" xml:space="preserve">
+    <value>MIT License
+
+Copyright (c) 2021 abbodi1406
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</value>
+  </data>
+  <data name="InsiderCurrentLabel.Text" xml:space="preserve">
+    <value>当前通道</value>
+  </data>
+  <data name="InsiderChecking.Text" xml:space="preserve">
+    <value>正在检查这台电脑…</value>
+  </data>
+  <data name="InsiderRefreshTooltip.Content" xml:space="preserve">
+    <value>刷新状态</value>
+  </data>
+  <data name="InsiderRefreshAccessible" xml:space="preserve">
+    <value>刷新状态</value>
+  </data>
+  <data name="InsiderChannelSubheading.Text" xml:space="preserve">
+    <value>选择预览通道，可用选项取决于当前 Windows 版本。</value>
+  </data>
+  <data name="InsiderSelectionPrompt.Text" xml:space="preserve">
+    <value>选择一个通道后继续。</value>
+  </data>
+  <data name="InsiderSelectionPromptLabel" xml:space="preserve">
+    <value>选择一个通道后继续。</value>
+  </data>
+  <data name="InsiderSelectionSummary" xml:space="preserve">
+    <value>已选择：{0}</value>
+  </data>
+  <data name="InsiderCurrentSummary" xml:space="preserve">
+    <value>本机已在「{0}」。</value>
+  </data>
+  <data name="InsiderLeaveAction.Content" xml:space="preserve">
+    <value>退出</value>
+  </data>
+  <data name="InsiderJoinAction.Content" xml:space="preserve">
+    <value>加入</value>
+  </data>
+  <data name="InsiderJoinLabel" xml:space="preserve">
+    <value>加入</value>
+  </data>
+  <data name="InsiderSwitchAction" xml:space="preserve">
+    <value>切换通道</value>
+  </data>
+  <data name="InsiderHelp.Header" xml:space="preserve">
+    <value>加入前须知</value>
+  </data>
+  <data name="InsiderSigningRequiresAdministrator" xml:space="preserve">
+    <value>预览签名：需要管理员权限才能读取</value>
+  </data>
+  <data name="AboutOpenSourceLibraries.Text" xml:space="preserve">
+    <value>项目使用的开源库</value>
+  </data>
+  <data name="AboutLibrarySource.Content" xml:space="preserve">
+    <value>源码</value>
+  </data>
+  <data name="AboutWindowsAppSdkLibrary.Description" xml:space="preserve">
+    <value>NuGet 包：微软软件许可条款</value>
+  </data>
+  <data name="InsiderCardSelected" xml:space="preserve">
+    <value>已选择</value>
+  </data>
+  <data name="InsiderBuildLoading" xml:space="preserve">
+    <value>正在查询…</value>
+  </data>
+  <data name="InsiderBuildNotListed" xml:space="preserve">
+    <value>暂无公布版本</value>
+  </data>
+  <data name="InsiderBuildAnnouncement" xml:space="preserve">
+    <value>已公布构建 {0}。</value>
+  </data>
+  <data name="InsiderBuildCached" xml:space="preserve">
+    <value>微软 Flight Hub · 缓存于 {0}</value>
+  </data>
+  <data name="InsiderBuildChecked" xml:space="preserve">
+    <value>微软 Flight Hub · 上次查询 {0}</value>
+  </data>
+  <data name="InsiderBuildChecking" xml:space="preserve">
+    <value>正在查询微软 Flight Hub…</value>
+  </data>
+  <data name="InsiderBuildUnavailable" xml:space="preserve">
+    <value>暂时无法从微软 Flight Hub 获取公布的版本。</value>
+  </data>
+</root>

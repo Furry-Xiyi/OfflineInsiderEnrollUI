@@ -1,0 +1,576 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AppDisplayName" xml:space="preserve">
+    <value>Xiyi Offline Insider Enroll</value>
+  </data>
+  <data name="HomeItem.Content" xml:space="preserve">
+    <value>Choose a channel</value>
+  </data>
+  <data name="HomePageWelcomeText.Text" xml:space="preserve">
+    <value>Welcome to the homepage, this is a WinUI 3template app</value>
+  </data>
+  <data name="AppearanceGroup.Text" xml:space="preserve">
+    <value>Appearance</value>
+  </data>
+  <data name="ThemeTitle.Text" xml:space="preserve">
+    <value>App Theme</value>
+  </data>
+  <data name="ThemeSubtitle.Text" xml:space="preserve">
+    <value>Select the app theme to display</value>
+  </data>
+  <data name="ThemeSystem.Content" xml:space="preserve">
+    <value>System Default</value>
+  </data>
+  <data name="ThemeLight.Content" xml:space="preserve">
+    <value>Light</value>
+  </data>
+  <data name="ThemeDark.Content" xml:space="preserve">
+    <value>Dark</value>
+  </data>
+  <data name="MaterialTitle.Text" xml:space="preserve">
+    <value>Background Material</value>
+  </data>
+  <data name="MaterialSubtitle.Text" xml:space="preserve">
+    <value>Select the app material to display</value>
+  </data>
+  <data name="SoundGroup.Text" xml:space="preserve">
+    <value>Sound</value>
+  </data>
+  <data name="SoundToggle.Header" xml:space="preserve">
+    <value>Enable Control Sounds</value>
+  </data>
+  <data name="AboutGroup.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="QQGroup.Text" xml:space="preserve">
+    <value>QQ Group</value>
+  </data>
+  <data name="DiscordGroup.Text" xml:space="preserve">
+    <value>Discord Channel</value>
+  </data>
+  <data name="Feedback.Text" xml:space="preserve">
+    <value>Send Feedback</value>
+  </data>
+  <data name="ExternalOpenDialog.Title" xml:space="preserve">
+    <value>This app is trying to open an external application</value>
+  </data>
+  <data name="ExternalOpenDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="ExternalOpenDialog.SecondaryButtonText" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="DialogMessage.Text" xml:space="preserve">
+    <value>Do you allow it?</value>
+  </data>
+  <data name="HomePageJoinButton.Content" xml:space="preserve">
+    <value>View GitHub repository</value>
+  </data>
+  <data name="Settings_SoundCard.Description" xml:space="preserve">
+    <value>Control interaction sounds in the app</value>
+  </data>
+  <data name="Settings_SoundCard.Header" xml:space="preserve">
+    <value>Control sound</value>
+  </data>
+  <data name="Settings_Breadcrumb" xml:space="preserve">
+    <value>Settings</value>
+  </data>
+  <data name="NavHome.Content" xml:space="preserve">
+    <value>Home</value>
+  </data>
+  <data name="SystemInfoBar.Title" xml:space="preserve">
+    <value>System Information:Windows</value>
+  </data>
+  <data name="CurrentStatusTitle.Text" xml:space="preserve">
+    <value>Current Enrollment Status</value>
+  </data>
+  <data name="ChannelSelectionTitle.Text" xml:space="preserve">
+    <value>Available channels</value>
+  </data>
+  <data name="ChannelCanary.Content" xml:space="preserve">
+    <value>Canary Channel</value>
+  </data>
+  <data name="ChannelDev.Content" xml:space="preserve">
+    <value>Dev Channel</value>
+  </data>
+  <data name="ChannelBeta.Content" xml:space="preserve">
+    <value>Beta Channel</value>
+  </data>
+  <data name="ChannelRP.Content" xml:space="preserve">
+    <value>Release Preview Channel</value>
+  </data>
+  <data name="EnrollButton.Content" xml:space="preserve">
+    <value>Enroll in Selected Channel</value>
+  </data>
+  <data name="UnenrollButton.Content" xml:space="preserve">
+    <value>Stop Receiving Insider Builds</value>
+  </data>
+  <data name="RefreshButton.Content" xml:space="preserve">
+    <value>Refresh Status</value>
+  </data>
+  <data name="RebootInfoBar.Title" xml:space="preserve">
+    <value>Restart Required</value>
+  </data>
+  <data name="RebootInfoBar.Message" xml:space="preserve">
+    <value>Changes have been applied. A restart is required for them to take effect.</value>
+  </data>
+  <data name="RebootButton.Content" xml:space="preserve">
+    <value>Restart Now</value>
+  </data>
+  <data name="ImportantNoticeTitle.Text" xml:space="preserve">
+    <value>Important Notice</value>
+  </data>
+  <data name="OpenDiagnosticsButton.Content" xml:space="preserve">
+    <value>Open Diagnostics &amp; Feedback Settings</value>
+  </data>
+  <data name="SystemInfoBar.Message" xml:space="preserve">
+    <value>Checking...</value>
+  </data>
+  <data name="CurrentStatusText.Text" xml:space="preserve">
+    <value>Not enrolled</value>
+  </data>
+  <data name="FlightSigningText.Text" xml:space="preserve">
+    <value>Flight Signing: Disabled</value>
+  </data>
+  <data name="ImportantNoticeContent.Text" xml:space="preserve">
+    <value>
+• Windows Insider Program requires Diagnostic Data set to "Full".
+• This tool only works on Windows 10 v1809 or later.
+• A restart may be required to enable Flight Signing.
+• This tool modifies the registry to enroll offline without a Microsoft account.
+  </value>
+  </data>
+  <data name="ThemeHeader.Title.Text" xml:space="preserve">
+    <value>App Theme</value>
+  </data>
+  <data name="ThemeHeader.Subtitle.Text" xml:space="preserve">
+    <value>Select the app's color theme</value>
+  </data>
+  <data name="MaterialHeader.Title.Text" xml:space="preserve">
+    <value>Background Material</value>
+  </data>
+  <data name="MaterialHeader.Subtitle.Text" xml:space="preserve">
+    <value>Select the window background material</value>
+  </data>
+  <data name="MaterialAcrylic.Text" xml:space="preserve">
+    <value>Acrylic</value>
+  </data>
+  <data name="MaterialMica.Text" xml:space="preserve">
+    <value>Mica</value>
+  </data>
+  <data name="MaterialMicaAlt.Text" xml:space="preserve">
+    <value>Mica Alt</value>
+  </data>
+  <data name="AboutTitle.Text" xml:space="preserve">
+    <value>About</value>
+  </data>
+  <data name="AppPublisher.Text" xml:space="preserve">
+    <value>WinUI 3 Graphical Interface Version</value>
+  </data>
+  <data name="AboutDescription_Part1.Text" xml:space="preserve">
+    <value>This tool allows offline enrollment into Windows Insider channels without a Microsoft account.</value>
+  </data>
+  <data name="AboutDescription_Part2.Text" xml:space="preserve">
+    <value>It modifies system registry entries to configure Insider settings.</value>
+  </data>
+  <data name="JoinLinks_QQ.Text" xml:space="preserve">
+    <value>QQ Group</value>
+  </data>
+  <data name="JoinLinks_Separator.Text" xml:space="preserve">
+    <value> | </value>
+  </data>
+  <data name="JoinLinks_Telegram.Text" xml:space="preserve">
+    <value>Telegram Group</value>
+  </data>
+  <data name="FeedbackButton.Text" xml:space="preserve">
+    <value>Send Feedback</value>
+  </data>
+  <data name="Copyright_AllRightsReserved" xml:space="preserve">
+    <value>All rights reserved.</value>
+  </data>
+  <data name="ConfirmEnrollDialog.Title" xml:space="preserve">
+    <value>Confirm Enrollment</value>
+  </data>
+  <data name="ConfirmEnrollDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="ConfirmEnrollDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="ConfirmEnrollDialog_Content" xml:space="preserve">
+    <value>Are you sure you want to enroll in {0}?
+
+This will modify system registry settings and may require a restart.</value>
+  </data>
+  <data name="EnrollSuccessDialog.Title" xml:space="preserve">
+    <value>Enrollment Successful</value>
+  </data>
+  <data name="EnrollSuccessDialog.CloseButtonText" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="EnrollSuccessDialog_NeedReboot.Text" xml:space="preserve">
+    <value>Successfully enrolled! A restart is required to complete the setup.</value>
+  </data>
+  <data name="EnrollSuccessDialog_NoReboot.Text" xml:space="preserve">
+    <value>Successfully enrolled! Please check for preview updates in Windows Update.</value>
+  </data>
+  <data name="ErrorDialog.Title" xml:space="preserve">
+    <value>Error</value>
+  </data>
+  <data name="ErrorDialog.CloseButtonText" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ErrorDialog_Content" xml:space="preserve">
+    <value>{0}</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.Title" xml:space="preserve">
+    <value>Confirm Unenrollment</value>
+  </data>
+  <data name="ConfirmUnenrollDialog_Content.Text" xml:space="preserve">
+    <value>Are you sure you want to stop receiving Insider Preview builds?
+
+This will revert to normal Windows Update.</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Confirm</value>
+  </data>
+  <data name="ConfirmUnenrollDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="UnenrollSuccessDialog.Title" xml:space="preserve">
+    <value>Operation Successful</value>
+  </data>
+  <data name="UnenrollSuccessDialog.CloseButtonText" xml:space="preserve">
+    <value>OK</value>
+  </data>
+  <data name="ConfirmRebootDialog.Title" xml:space="preserve">
+    <value>Confirm Restart</value>
+  </data>
+  <data name="ConfirmRebootDialog_Content.Text" xml:space="preserve">
+    <value>Are you sure you want to restart your computer now? Please save all work first.</value>
+  </data>
+  <data name="ConfirmRebootDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Restart Now</value>
+  </data>
+  <data name="ConfirmRebootDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="FeedbackDialog.Title" xml:space="preserve">
+    <value>Open External Link</value>
+  </data>
+  <data name="FeedbackDialog_Content.Text" xml:space="preserve">
+    <value>The app is about to open an external application. Continue?</value>
+  </data>
+  <data name="FeedbackDialog.PrimaryButtonText" xml:space="preserve">
+    <value>Continue</value>
+  </data>
+  <data name="FeedbackDialog.CloseButtonText" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Home_Breadcrumb" xml:space="preserve">
+    <value>Choose a channel</value>
+  </data>
+  <data name="EnrollmentStatusCard.Header" xml:space="preserve">
+    <value>Current enrollment</value>
+  </data>
+  <data name="ChannelSelectionHint.Text" xml:space="preserve">
+    <value>Select an offline profile for this device. The same profile can lead to different builds depending on your installed Windows version.</value>
+  </data>
+  <data name="FutureChannelTitle.Text" xml:space="preserve">
+    <value>Experimental (Future Platforms)</value>
+  </data>
+  <data name="FutureChannel" xml:space="preserve">
+    <value>Experimental (Future Platforms)</value>
+  </data>
+  <data name="ReleaseChannelTitle.Text" xml:space="preserve">
+    <value>Release Preview</value>
+  </data>
+  <data name="ReleaseChannel" xml:space="preserve">
+    <value>Release Preview</value>
+  </data>
+  <data name="ExperimentalChannel" xml:space="preserve">
+    <value>Experimental</value>
+  </data>
+  <data name="Experimental26H1" xml:space="preserve">
+    <value>Experimental (26H1)</value>
+  </data>
+  <data name="BetaChannel" xml:space="preserve">
+    <value>Beta</value>
+  </data>
+  <data name="Beta26H1" xml:space="preserve">
+    <value>Beta (26H1)</value>
+  </data>
+  <data name="FutureDetailText" xml:space="preserve">
+    <value>Earliest platform changes. Returning to a lower build may require a clean installation.</value>
+  </data>
+  <data name="ExperimentalDetailText" xml:space="preserve">
+    <value>Try features while they are still in active development.</value>
+  </data>
+  <data name="Experimental26H1DetailText" xml:space="preserve">
+    <value>Try experimental features on the 26H1 baseline.</value>
+  </data>
+  <data name="BetaDetailText" xml:space="preserve">
+    <value>Try features closer to public release.</value>
+  </data>
+  <data name="Beta26H1DetailText" xml:space="preserve">
+    <value>Try near-release features on the 26H1 baseline.</value>
+  </data>
+  <data name="ReleaseDetailText" xml:space="preserve">
+    <value>Preview the next public release when offered to this Windows baseline.</value>
+  </data>
+  <data name="InsiderChannelUnavailable" xml:space="preserve">
+    <value>Unavailable on this Windows build or under the current policies.</value>
+  </data>
+  <data name="InsiderUnsupported" xml:space="preserve">
+    <value>This Windows version is not supported.</value>
+  </data>
+  <data name="InsiderManaged" xml:space="preserve">
+    <value>Windows Update or diagnostics policy is managed. No changes will be made.</value>
+  </data>
+  <data name="InsiderNotEnrolled" xml:space="preserve">
+    <value>Not enrolled</value>
+  </data>
+  <data name="InsiderEnrolled" xml:space="preserve">
+    <value>Enrolled: {0}</value>
+  </data>
+  <data name="InsiderSigningOn" xml:space="preserve">
+    <value>Flight signing: enabled</value>
+  </data>
+  <data name="InsiderSigningOff" xml:space="preserve">
+    <value>Flight signing: disabled</value>
+  </data>
+  <data name="InsiderSigningUnknown" xml:space="preserve">
+    <value>Flight signing: unable to read</value>
+  </data>
+  <data name="InsiderReadError" xml:space="preserve">
+    <value>Could not read enrollment status</value>
+  </data>
+  <data name="InsiderNotice.Text" xml:space="preserve">
+    <value>Offline enrollment changes local Windows Insider settings and may require optional diagnostic data and a restart. Downloads still need an Internet connection; enablement does not guarantee an update will be offered.</value>
+  </data>
+  <data name="OpenOfficialChannels.Content" xml:space="preserve">
+    <value>Microsoft Flight Hub</value>
+  </data>
+  <data name="OfflineEnginePayload" xml:space="preserve">
+    <value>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</value>
+  </data>
+  <data name="OfflineEngineLicense" xml:space="preserve">
+    <value>MIT License
+
+Copyright (c) 2021 abbodi1406
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</value>
+  </data>
+  <data name="InsiderCurrentLabel.Text" xml:space="preserve">
+    <value>CURRENT ENROLLMENT</value>
+  </data>
+  <data name="InsiderChecking.Text" xml:space="preserve">
+    <value>Checking this PC…</value>
+  </data>
+  <data name="InsiderRefreshTooltip.Content" xml:space="preserve">
+    <value>Refresh status</value>
+  </data>
+  <data name="InsiderRefreshAccessible" xml:space="preserve">
+    <value>Refresh status</value>
+  </data>
+  <data name="InsiderChannelSubheading.Text" xml:space="preserve">
+    <value>Choose a channel. Availability depends on your Windows version.</value>
+  </data>
+  <data name="InsiderSelectionPrompt.Text" xml:space="preserve">
+    <value>Select a channel to continue.</value>
+  </data>
+  <data name="InsiderSelectionPromptLabel" xml:space="preserve">
+    <value>Select a channel to continue.</value>
+  </data>
+  <data name="InsiderSelectionSummary" xml:space="preserve">
+    <value>Selected: {0}</value>
+  </data>
+  <data name="InsiderCurrentSummary" xml:space="preserve">
+    <value>This PC is already on {0}.</value>
+  </data>
+  <data name="InsiderLeaveAction.Content" xml:space="preserve">
+    <value>Leave</value>
+  </data>
+  <data name="InsiderJoinAction.Content" xml:space="preserve">
+    <value>Join</value>
+  </data>
+  <data name="InsiderJoinLabel" xml:space="preserve">
+    <value>Join</value>
+  </data>
+  <data name="InsiderSwitchAction" xml:space="preserve">
+    <value>Switch channel</value>
+  </data>
+  <data name="InsiderHelp.Header" xml:space="preserve">
+    <value>Before you join</value>
+  </data>
+  <data name="InsiderSigningRequiresAdministrator" xml:space="preserve">
+    <value>Flight signing: administrator access required to read</value>
+  </data>
+  <data name="AboutOpenSourceLibraries.Text" xml:space="preserve">
+    <value>Open-source libraries used in this project</value>
+  </data>
+  <data name="AboutLibrarySource.Content" xml:space="preserve">
+    <value>Source</value>
+  </data>
+  <data name="AboutWindowsAppSdkLibrary.Description" xml:space="preserve">
+    <value>NuGet distribution: Microsoft Software License Terms</value>
+  </data>
+  <data name="InsiderCardSelected" xml:space="preserve">
+    <value>Selected</value>
+  </data>
+  <data name="InsiderBuildLoading" xml:space="preserve">
+    <value>Checking…</value>
+  </data>
+  <data name="InsiderBuildNotListed" xml:space="preserve">
+    <value>No published build</value>
+  </data>
+  <data name="InsiderBuildAnnouncement" xml:space="preserve">
+    <value>Published build {0}.</value>
+  </data>
+  <data name="InsiderBuildCached" xml:space="preserve">
+    <value>Microsoft Flight Hub · cached result from {0}</value>
+  </data>
+  <data name="InsiderBuildChecked" xml:space="preserve">
+    <value>Microsoft Flight Hub · checked {0}</value>
+  </data>
+  <data name="InsiderBuildChecking" xml:space="preserve">
+    <value>Checking Microsoft Flight Hub…</value>
+  </data>
+  <data name="InsiderBuildUnavailable" xml:space="preserve">
+    <value>Cannot currently retrieve published builds from Microsoft Flight Hub.</value>
+  </data>
+</root>
