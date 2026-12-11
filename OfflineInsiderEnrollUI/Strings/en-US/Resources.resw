@@ -573,4 +573,37 @@ SOFTWARE.
   <data name="InsiderBuildUnavailable" xml:space="preserve">
     <value>Cannot currently retrieve published builds from Microsoft Flight Hub.</value>
   </data>
+  <data name="SupporterCard.Header" xml:space="preserve">
+    <value>Support development</value>
+  </data>
+  <data name="SupporterCard.Description" xml:space="preserve">
+    <value>Buy a one-time supporter badge through the Microsoft Store. Optional; all current features remain available.</value>
+  </data>
+  <data name="SupporterButton.Content" xml:space="preserve">
+    <value>Support the developer</value>
+  </data>
+  <data name="SupporterLoading" xml:space="preserve">
+    <value>Contacting Microsoft Store…</value>
+  </data>
+  <data name="SupporterPurchasePrice" xml:space="preserve">
+    <value>Microsoft Store: {0}</value>
+  </data>
+  <data name="SupporterUnavailable" xml:space="preserve">
+    <value>The badge is unavailable. Check that you are signed in to Microsoft Store and try again later.</value>
+  </data>
+  <data name="SupporterCanceled" xml:space="preserve">
+    <value>Purchase not completed.</value>
+  </data>
+  <data name="SupporterLicensePending" xml:space="preserve">
+    <value>Waiting for Microsoft Store to sync your license…</value>
+  </data>
+  <data name="SupporterPurchaseFailed" xml:space="preserve">
+    <value>Microsoft Store could not complete the purchase. Please try again later.</value>
+  </data>
+  <data name="SupporterOwnedTitle" xml:space="preserve">
+    <value>Development supported</value>
+  </data>
+  <data name="SupporterOwnedDescription" xml:space="preserve">
+    <value>Thank you for your support!</value>
+  </data>
 </root>

@@ -30,7 +30,7 @@
                 <Rectangle x:Name="SelectedCardPressed" Fill="{ThemeResource AccentFillColorTertiaryBrush}"/>
                 <Rectangle x:Name="SelectedCardText" Fill="{ThemeResource TextOnAccentFillColorPrimaryBrush}"/>
             </Grid>
-            <StackPanel MaxWidth="1080" Spacing="20">
+            <StackPanel MaxWidth="1350" Spacing="20">
                 <controls:SettingsCard x:Name="CurrentChannelCard" IsClickEnabled="False" IsActionIconVisible="False" HorizontalAlignment="Stretch">
                     <controls:SettingsCard.Header>
                         <StackPanel Spacing="3">

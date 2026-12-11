@@ -573,4 +573,37 @@ SOFTWARE.
   <data name="InsiderBuildUnavailable" xml:space="preserve">
     <value>暂时无法从微软 Flight Hub 获取公布的版本。</value>
   </data>
+  <data name="SupporterCard.Header" xml:space="preserve">
+    <value>捐助开发</value>
+  </data>
+  <data name="SupporterCard.Description" xml:space="preserve">
+    <value>通过微软商店一次性购买支持者徽章。完全自愿，不影响现有功能。</value>
+  </data>
+  <data name="SupporterButton.Content" xml:space="preserve">
+    <value>捐助开发者</value>
+  </data>
+  <data name="SupporterLoading" xml:space="preserve">
+    <value>正在联系微软商店…</value>
+  </data>
+  <data name="SupporterPurchasePrice" xml:space="preserve">
+    <value>微软商店：{0}</value>
+  </data>
+  <data name="SupporterUnavailable" xml:space="preserve">
+    <value>当前无法获取徽章。请确认已登录微软商店，稍后再试。</value>
+  </data>
+  <data name="SupporterCanceled" xml:space="preserve">
+    <value>未完成购买。</value>
+  </data>
+  <data name="SupporterLicensePending" xml:space="preserve">
+    <value>正在等待微软商店同步许可证…</value>
+  </data>
+  <data name="SupporterPurchaseFailed" xml:space="preserve">
+    <value>微软商店未能完成购买，请稍后再试。</value>
+  </data>
+  <data name="SupporterOwnedTitle" xml:space="preserve">
+    <value>已捐助开发</value>
+  </data>
+  <data name="SupporterOwnedDescription" xml:space="preserve">
+    <value>感谢你的支持！</value>
+  </data>
 </root>

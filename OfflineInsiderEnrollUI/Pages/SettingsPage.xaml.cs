@@ -20,6 +20,15 @@ namespace OfflineInsiderEnrollUI.Pages
             this.Loaded += SettingsPage_Loaded;
         }
 
+        private void SettingsScroll_SizeChanged(object sender, SizeChangedEventArgs e)
+        {
+            if (SettingsContentHost is null || SettingsContent is null) return;
+
+            var margin = SettingsContentHost.Margin;
+            var available = Math.Max(0, e.NewSize.Width - margin.Left - margin.Right);
+            SettingsContent.Width = Math.Min(SettingsContent.MaxWidth, available);
+        }
+
         private void SettingsPage_Loaded(object sender, RoutedEventArgs e)
         {
             _isInitializing = true;
